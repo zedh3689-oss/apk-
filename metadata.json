@@ -1,0 +1,6 @@
+{
+  "name": "كادر — استوديو إنتاج الفيديو القصير",
+  "description": "استوديو إنتاج احترافي لكتابة السيناريو وتخطيط اللقطات ومعاينة الإطار العمودي لمنصتي TikTok وInstagram Reels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
